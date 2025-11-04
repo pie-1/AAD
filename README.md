@@ -1,6 +1,6 @@
 <div align="center">
 
-  # OpenShelf
+  # CollegeBuddy
 
 
   
@@ -32,24 +32,22 @@ To get started with OpenShelf, follow these steps:
 
 1. **Clone the repository**
    Make sure you have the proper access to the repository and your SSH keys are set up correctly.
-   ```bash
-   git clone git@github.com:freeCodeCamp-2025-Summer-Hackathon/OpenShelf.git
-   ```
+   
 
 2. **Navigate to the project directory**
    ```bash
-   cd OpenShelf
+   cd CollegeBuddy
    ```
 
 3. **Set up the database**
    - Ensure you have PostgreSQL installed and running.
-   - Create a new database named `openshelf`. Change the `PGPASSWORD` if your PostgreSQL user has a different password.
+   - Create a new database named `CollegeBuddy`. Change the `PGPASSWORD` if your PostgreSQL user has a different password.
    ```bash
    PGPASSWORD=postgres psql -h localhost -p 5432 -U postgres -c "CREATE DATABASE openshelf;" 2>/dev/null
    ```
    - Check if the database is properly created:
    ```bash
-   PGPASSWORD=postgres psql -h localhost -p 5432 -U postgres -d openshelf
+   PGPASSWORD=postgres psql -h localhost -p 5432 -U postgres -d CollegeBuddy
    ```
    - Update the database settings in `backend/backend/settings.py` with your PostgreSQL credentials.
 
@@ -95,5 +93,5 @@ To get started with OpenShelf, follow these steps:
 ---
 
 <div align="center">
-   This project is part of the <strong>freeCodeCamp 2025 Summer Hackathon</strong>, created by <strong>Team Lavender</strong>.
+   This project is part of the <strong>AAD project</strong>, created by <strong>Team ByteMe</strong>.
 </div>
