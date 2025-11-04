@@ -1,6 +1,6 @@
 <div align="center">
 
-# OpenShelf API Documentation
+# CollegeBuddy API Documentation
 
 </div>
 
